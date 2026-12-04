@@ -34,7 +34,7 @@ describe("Worker", () => {
     const body = await response.json() as { era: string; year: number; label: string };
     const expectedYear = new Date().getFullYear() - 2018;
 
-    expect(body.era).toBe("令和");
+    expect(body.era).toBe("令和111");
     expect(body.year).toBe(expectedYear);
     expect(body.label).toBe(`令和${expectedYear}年`);
   });
